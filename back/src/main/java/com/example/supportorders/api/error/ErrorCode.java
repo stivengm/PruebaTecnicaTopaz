@@ -1,0 +1,15 @@
+package com.example.supportorders.api.error;
+
+public enum ErrorCode {
+    ERROR_VALIDATION,
+
+
+    MALFORMED_REQUEST,
+    ORDER_NOT_FOUND,
+    NOT_FOUND,
+    METHOD_NOT_ALLOWED,
+    DUPLICATE_ACTIVE_ORDER,
+    INVALID_STATUS_TRANSITION,
+    CONCURRENT_MODIFICATION,
+    ERR_INTERNAL
+}

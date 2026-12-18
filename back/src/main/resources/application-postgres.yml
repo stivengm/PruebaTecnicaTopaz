@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/supportorders}
+    username: ${DB_USER:supportorders}
+    password: ${DB_PASSWORD:supportorders}
+  h2:
+    console:
+      enabled: false
